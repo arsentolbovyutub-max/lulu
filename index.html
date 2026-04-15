@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body{
+            font-size: 14px; font-family: sans-serif; display: grid; place-items: center; height: 100vh;
+            margin: 0;}
+            .modal{display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.5);}
+            .modal.active{display: block;}
+            .modal_content{background-color: #fff; margin: 10% auto; padding: 20px; width: 50%; border-radius: 8px;  text-align: center; position: relative;}
+            .close_btn{position: absolute; right: 15px; top: 5px; font-size: 25px; cursor: pointer;}
+            canvas{max-height: 300px;}
+    </style>
+</head>
+<body>
+    <button id="openModal">Grafini ochish</button>
+
+    <div class="modal" id="chartModal">
+        <div class="modal_content">
+            <span class="close_btn">&times;</span>
+            <h2>Bar Chart</h2>
+            <p>Statistika Natijalari</p>
+            <canvas id="myBarChart"></canvas>
+            <button class="modal_active">Yopish</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
